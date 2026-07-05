@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <a href="index.html" class="brand">Portfolio Admin</a>
+        <button id="logoutBtn" class="btn btn-secondary">Logout</button>
+      </header>
+
+      <section class="section-card admin-panel">
+        <div class="section-heading">
+          <p class="eyebrow">Control panel</p>
+          <h1>Edit Portfolio Content</h1>
+        </div>
+        <div class="admin-grid">
+          <form id="adminForm" class="admin-form">
+            <label>
+              Name
+              <input type="text" name="name" />
+            </label>
+            <label>
+              Title
+              <input type="text" name="title" />
+            </label>
+            <label>
+              Hero text
+              <textarea name="heroText" rows="3"></textarea>
+            </label>
+            <label>
+              Message text
+              <textarea name="messageText" rows="3"></textarea>
+            </label>
+            <label>
+              Project 1 title
+              <input type="text" name="project1Title" />
+            </label>
+            <label>
+              Project 1 description
+              <textarea name="project1Desc" rows="2"></textarea>
+            </label>
+            <label>
+              Project 1 link
+              <input type="url" name="project1Link" />
+            </label>
+            <label>
+              Project 1 button text
+              <input type="text" name="project1Action" />
+            </label>
+            <label>
+              Project 2 title
+              <input type="text" name="project2Title" />
+            </label>
+            <label>
+              Project 2 description
+              <textarea name="project2Desc" rows="2"></textarea>
+            </label>
+            <label>
+              Project 2 link
+              <input type="url" name="project2Link" />
+            </label>
+            <label>
+              Project 2 button text
+              <input type="text" name="project2Action" />
+            </label>
+            <label>
+              Project 3 title
+              <input type="text" name="project3Title" />
+            </label>
+            <label>
+              Project 3 description
+              <textarea name="project3Desc" rows="2"></textarea>
+            </label>
+            <label>
+              Project 3 link
+              <input type="url" name="project3Link" />
+            </label>
+            <label>
+              Project 3 button text
+              <input type="text" name="project3Action" />
+            </label>
+            <label>
+              Profile image
+              <input type="file" name="profileImageFile" accept="image/*" />
+            </label>
+            <p class="status-text">Upload a photo from your device to update the profile picture.</p>
+            <div class="admin-actions">
+              <button type="submit" class="btn btn-primary">Save Changes</button>
+              <button type="button" id="resetBtn" class="btn btn-secondary">Reset</button>
+            </div>
+            <p id="statusText" class="status-text">Changes are saved locally in your browser.</p>
+          </form>
+
+          <aside class="admin-preview">
+            <div class="preview-card">
+              <div class="preview-image-wrap">
+                <img id="previewImage" src="assets/profile.svg" alt="Profile preview" />
+              </div>
+              <div class="preview-copy">
+                <p class="eyebrow">Live Preview</p>
+                <h2 id="previewName">Rafi Zubayer</h2>
+                <p id="previewTitle">Full-Stack Developer & UI Designer</p>
+                <p id="previewHero">I build modern digital experiences that turn ideas into polished products.</p>
+              </div>
+            </div>
+            <div class="message-list-card">
+              <div class="section-heading">
+                <p class="eyebrow">Messages</p>
+                <h3>Received messages</h3>
+              </div>
+              <div id="messageList" class="message-list"></div>
+            </div>
+          </aside>
+        </div>
+      </section>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

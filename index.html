@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio | Creative Developer</title>
+    <meta name="description" content="A modern portfolio website with project showcase, message section, and admin panel." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <a href="#hero" class="brand">Rafi</a>
+        <nav class="nav-links">
+          <a href="#projects">Projects</a>
+          <a href="#message">Message</a>
+          <a href="#admin">Admin</a>
+        </nav>
+      </header>
+
+      <main>
+        <section id="hero" class="hero section-card">
+          <div class="hero-copy">
+            <p class="eyebrow">Hello, I'm</p>
+            <h1 data-bind="name">Rafi Zubayer</h1>
+            <h2 data-bind="title">Full-Stack WebDeveloper</h2>
+            <p class="lead" data-bind="heroText">
+              I build modern digital experiences that turn ideas into polished products.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#projects">View Projects</a>
+              <a class="btn btn-secondary" href="#message">Send a Message</a>
+            </div>
+          </div>
+          <div class="hero-visual">
+            <img id="profileImage" src="assets/profile.svg" alt="Profile portrait" />
+          </div>
+        </section>
+
+        <section id="projects" class="section-card">
+          <div class="section-heading">
+            <p class="eyebrow">Featured work</p>
+            <h3>Projects</h3>
+          </div>
+          <div class="project-grid">
+            <article class="project-card">
+              <h4 data-bind="project1Title">AI Study Planner</h4>
+              <p data-bind="project1Desc">Built a smart planning app that helps students organize daily tasks and study routines.</p>
+              <a data-bind="project1Link" href="https://github.com/" target="_blank" rel="noreferrer"><span data-bind="project1Action">Live Preview →</span></a>
+            </article>
+            <article class="project-card">
+              <h4 data-bind="project2Title">Modern Portfolio</h4>
+              <p data-bind="project2Desc">Crafted a polished portfolio experience with storytelling, visuals, and seamless interactions.</p>
+              <a data-bind="project2Link" href="https://github.com/" target="_blank" rel="noreferrer"><span data-bind="project2Action">See Code →</span></a>
+            </article>
+            <article class="project-card">
+              <h4 data-bind="project3Title">E-Commerce UI</h4>
+              <p data-bind="project3Desc">Designed a premium storefront interface focused on conversion, clarity, and speed.</p>
+              <a data-bind="project3Link" href="https://github.com/" target="_blank" rel="noreferrer"><span data-bind="project3Action">Open Project →</span></a>
+            </article>
+          </div>
+        </section>
+
+        <section id="message" class="section-card message-section">
+          <div>
+            <p class="eyebrow">Let’s connect</p>
+            <h3>Message</h3>
+            <p class="lead" data-bind="messageText">
+              Whether you need a custom website, product design, or a development partner, I’m ready to help.
+            </p>
+          </div>
+          <form id="messageForm" class="message-form">
+            <input type="text" name="senderName" placeholder="Your name" required />
+            <input type="email" name="senderEmail" placeholder="Your email" required />
+            <textarea name="senderMessage" rows="4" placeholder="Write your message" required></textarea>
+            <button type="submit">Send Message</button>
+            <p id="messageStatus" class="status-text"></p>
+          </form>
+        </section>
+
+        <section id="admin" class="section-card admin-panel">
+          <div class="section-heading">
+            <p class="eyebrow">Control panel</p>
+            <h3>Admin</h3>
+          </div>
+          <p class="lead">
+            Manage your portfolio content from a dedicated admin page with secure login access.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="admin-login.html">Go to Admin Login</a>
+            <a class="btn btn-secondary" href="#hero">Back to Top</a>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin Login</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-shell auth-shell">
+      <section class="section-card auth-card">
+        <p class="eyebrow">Secure access</p>
+        <h1>Admin Login</h1>
+        <p class="lead">Use the admin credentials to open the control panel.</p>
+        <form id="loginForm" class="admin-form">
+          <label>
+            Email
+            <input type="email" name="email" placeholder="admin@portfolio.com" required />
+          </label>
+          <label>
+            Password
+            <input type="password" name="password" placeholder="admin123" required />
+          </label>
+          <button type="submit" class="btn btn-primary">Login</button>
+          <p id="statusText" class="status-text">Demo credentials: admin@portfolio.com / admin123</p>
+        </form>
+        <a class="btn btn-secondary" href="index.html">Back to Portfolio</a>
+      </section>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
